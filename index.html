@@ -1,325 +1,265 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DoorDash – $500 GIFTCARD</title>
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6DRTCQ7GR8"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-6DRTCQ7GR8', { debug_mode: true });
-</script>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-body {
-  background: #f3f4f2;
-  font-family: 'Barlow', sans-serif;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 40px 16px 60px;
-}
-
-.card {
-  background: #fff;
-  border-radius: 16px;
-  width: 100%;
-  max-width: 460px;
-  overflow: hidden;
-  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
-}
-
-/* Header - Wingstop Green */
-.header {
-  background: #0f5e2b;
-  padding: 28px 24px 24px;
-  text-align: center;
-}
-
-.header .brand-sub {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 3px;
-  color: rgba(255,255,255,0.6);
-  text-transform: uppercase;
-  margin-bottom: 6px;
-}
-
-.header .logo {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 42px;
-  font-weight: 800;
-  color: #fff;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-/* Body */
-.body {
-  padding: 28px 24px 32px;
-}
-
-.prize {
-  text-align: center;
-  margin-bottom: 20px;
-}
-
-.prize h1 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 52px;
-  font-weight: 800;
-  color: #0f5e2b;
-  line-height: 1.1;
-}
-
-.prize .subtitle {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  color: #0f5e2b;
-  margin-top: 6px;
-  text-transform: uppercase;
-}
-
-/* Steps */
-.steps {
-  list-style: none;
-  margin-bottom: 24px;
-}
-
-.steps li {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 10px 0;
-}
-
-.step-num {
-  min-width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: #0f5e2b;
-  color: #fff;
-  font-size: 15px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.steps li span {
-  font-size: 15px;
-  color: #222;
-  font-weight: 500;
-}
-
-/* CTA */
-.cta-btn {
-  display: block;
-  width: 100%;
-  background: #0f5e2b;
-  color: #fff;
-  font-size: 18px;
-  font-weight: 700;
-  padding: 18px;
-  border: none;
-  border-radius: 10px;
-  cursor: pointer;
-  transition: background 0.2s;
-  margin-bottom: 12px;
-}
-
-.cta-btn:hover {
-  background: #0b4721;
-}
-
-.cta-note {
-  text-align: center;
-  font-size: 12px;
-  color: #6c757d;
-}
-
-/* Availability */
-.avail-box {
-  border: 1.5px solid #d9e4dc;
-  border-radius: 10px;
-  padding: 18px 20px;
-  text-align: center;
-  margin: 20px 24px 0;
-}
-
-.avail-box .label {
-  font-size: 14px;
-  font-weight: 600;
-  color: #222;
-  margin-bottom: 10px;
-}
-
-.avail-box .countries {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-
-.flag-box {
-  background: #2a2a2a;
-  border-radius: 8px;
-  width: 52px;
-  height: 36px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.avail-box .fine {
-  font-size: 12px;
-  color: #6c757d;
-}
-
-/* FAQ */
-.faq-card {
-  background: #fff;
-  border-radius: 16px;
-  width: 100%;
-  max-width: 460px;
-  margin-top: 16px;
-  padding: 28px 24px;
-  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
-}
-
-.faq-card h2 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 22px;
-  font-weight: 800;
-  color: #0f5e2b;
-  margin-bottom: 16px;
-}
-
-.faq-item {
-  border-top: 1px solid #e8eaed;
-  cursor: pointer;
-}
-
-.faq-item:last-child {
-  border-bottom: 1px solid #e8eaed;
-}
-
-.faq-q {
-  font-size: 14px;
-  font-weight: 600;
-  color: #0f5e2b;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px 0;
-}
-
-.faq-icon {
-  font-size: 22px;
-  color: #999;
-}
-
-.faq-a {
-  font-size: 13.5px;
-  color: #555;
-  line-height: 1.7;
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.35s ease, padding-bottom 0.3s ease;
-  padding-bottom: 0;
-}
-
-.faq-item.open .faq-a {
-  max-height: 300px;
-  padding-bottom: 16px;
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claim Your $500 in Wingstop Savings | Wingstop Rewards</title>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NV4733DL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #f0f7f0 0%, #e6f2e6 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px 16px 40px;
+      color: #1a1a1a;
+    }
+    .online {
+      background: #fff;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 8px; height: 8px;
+      background: #22c55e;
+      border-radius: 50%;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      max-width: 420px;
+      width: 100%;
+      padding: 32px 28px;
+      text-align: center;
+    }
+    .logo-wrap {
+      width: 180px;
+      height: 70px;
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f5e2b;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .logo-text {
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+    h1 strong {
+      color: #0f5e2b;
+      font-weight: 700;
+    }
+    .steps-box {
+      background: #f8fafc;
+      border-radius: 12px;
+      margin: 24px 0;
+      text-align: left;
+      overflow: hidden;
+    }
+    .steps-header {
+      background: #e2e8f0;
+      padding: 12px 16px;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .step {
+      padding: 12px 16px;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 14px;
+      display: flex;
+      gap: 10px;
+    }
+    .step:last-child { border-bottom: none; }
+    .step-num {
+      color: #0f5e2b;
+      font-weight: 700;
+      min-width: 18px;
+    }
+    .cta {
+      display: block;
+      width: 100%;
+      background: linear-gradient(90deg, #0f5e2b, #0b4721);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 17px;
+      font-weight: 700;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 14px rgba(15,94,43,0.35);
+      transition: transform 0.15s, box-shadow 0.15s;
+      text-decoration: none;
+      text-align: center;
+    }
+    .cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(15,94,43,0.45);
+    }
+    .rating-card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+      max-width: 420px;
+      width: 100%;
+      margin-top: 20px;
+      padding: 20px;
+      text-align: center;
+    }
+    .stars { color: #22c55e; font-size: 22px; letter-spacing: 2px; margin-bottom: 6px; }
+    .rating-score { font-size: 18px; font-weight: 700; }
+    .rating-sub { font-size: 13px; color: #64748b; margin-top: 2px; }
+    .trustpilot {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 10px;
+      font-size: 13px;
+      color: #00b67a;
+      font-weight: 600;
+    }
+    .faq {
+      max-width: 420px;
+      width: 100%;
+      margin-top: 28px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+      padding: 24px;
+    }
+    .faq h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #0f5e2b;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .faq-item { margin-bottom: 16px; }
+    .faq-item h3 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+    .faq-item p { font-size: 13px; color: #475569; line-height: 1.5; }
+  </style>
 </head>
-
 <body>
-
-<div class="card">
-  <div class="header">
-    <div class="logo">WINGSTOP</div>
+  <div class="online">
+    <span class="dot"></span>
+    <span id="online-count">831</span> online now
   </div>
 
-  <div class="body">
-    <div class="prize">
-      <h1>Up to $500</h1>
-      <div class="subtitle">WINGSTOP GIFTCARD</div>
+  <div class="card">
+    <div class="logo-wrap">
+      <div class="logo-text">WINGSTOP</div>
+    </div>
+    <h1>
+      Complete the steps below to claim your<br>
+      <strong>$500 in Wingstop savings</strong>
+    </h1>
+
+    <div class="steps-box">
+      <div class="steps-header">Steps to Qualify</div>
+      <div class="step"><span class="step-num">1.</span> Click on “Claim Now”</div>
+      <div class="step"><span class="step-num">2.</span> Enter your email and basic information</div>
+      <div class="step"><span class="step-num">3.</span> Complete 4–5 sponsored deals (required)</div>
+      <div class="step"><span class="step-num">4.</span> Claim your $500 in Wingstop savings</div>
     </div>
 
-    <ul class="steps">
-      <li><span class="step-num">1</span><span>Continue to Offer</span></li>
-      <li><span class="step-num">2</span><span>Enter basic details</span></li>
-      <li><span class="step-num">3</span><span>Complete 5-6 partner offers</span></li>
-      <li><span class="step-num">4</span><span>receive a Giftcard</span></li>
-    </ul>
-
-    <button type="button" class="cta-btn" onclick="redirect()">Continue</button>
-
-    <p class="cta-note">Complete 4–5 partner offers to finish the review process</p>
+    <a href="https://giftclick.org/?offer_id=4495&aff_id=17763" class="cta">
+      CLAIM NOW
+    </a>
   </div>
 
-  <div class="avail-box">
-    <div class="label">Available to residents of:</div>
-    <div class="fine">USA · UK · Canada · Australia</div>
-  </div>
-</div>
-
-<div class="faq-card">
-  <h2>Frequently Asked Questions</h2>
-
-  <div class="faq-item">
-    <div class="faq-q">What is this program? <span class="faq-icon">+</span></div>
-    <div class="faq-a">This is a Feedback program where participants provide feedback on partner services for a chance to receive Wingstop Giftcard.</div>
+  <div class="rating-card">
+    <div class="stars">★★★★★</div>
+    <div class="rating-score">4.9 out of 5</div>
+    <div class="rating-sub">Based on 2,087 reviews</div>
+    <div class="trustpilot">★ Trustpilot</div>
   </div>
 
-  <div class="faq-item">
-    <div class="faq-q">How do I qualify? <span class="faq-icon">+</span></div>
-    <div class="faq-a">Enter your details and complete 4–5 partner offers. Once verified, you will be entered into the reward process.</div>
+  <div class="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h3>Who is this offer for?</h3>
+      <p>Eligibility depends on the promotion partner’s current requirements. Review the terms shown on the next page before participating.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How much can I save?</h3>
+      <p>Eligible participants may qualify for $500 in Wingstop savings after completing the stated requirements.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What are sponsored deals?</h3>
+      <p>Sponsored deals are third-party offers that may include trials, subscriptions, purchases, or app activities. Each deal shows its own terms and any cost before you choose it.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How many deals do I need to complete?</h3>
+      <p>The promotion typically requires completing 4–5 qualifying deals. The exact rules appear on the partner’s eligibility page.</p>
+    </div>
   </div>
 
-  <div class="faq-item">
-    <div class="faq-q">Is this affiliated with Winstop? <span class="faq-icon">+</span></div>
-    <div class="faq-a">No. This programme is operated by a third-party rewards platform and is not affiliated with, endorsed by, or sponsored by Wingstop.</div>
-  </div>
-</div>
+  <script>
+    setInterval(() => {
+      const el = document.getElementById('online-count');
+      let n = parseInt(el.textContent);
+      n += Math.floor(Math.random() * 5) - 2;
+      if (n < 690) n = 720;
+      if (n > 930) n = 900;
+      el.textContent = n;
+    }, 3000);
+  </script>
 
-<script>
-document.querySelectorAll('.faq-item').forEach(function(item) {
-  item.querySelector('.faq-q').addEventListener('click', function() {
-    const isOpen = item.classList.contains('open');
-    document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('open'));
-    if (!isOpen) item.classList.add('open');
-  });
-});
-</script>
-<script>
-  function redirect() {
-
-    gtag('event', 'cta_click', {
-      event_category: 'engagement',
-      event_label: 'Gift Card CTA',
-      value: 1,
-      event_callback: function() {
-        window.location.href = "https://giftclick.org/aff_c?offer_id=1541&aff_id=17763";
-      }
-    });
-
-    setTimeout(function() {
-      window.location.href = "https://giftclick.org/aff_c?offer_id=1541&aff_id=17763";
-    }, 100);
-  }
-</script>
+  <script>
+  (function () {
+    const KEY = 'aff_source';
+    const urlSource = new URLSearchParams(window.location.search).get('source');
+    const source = urlSource || sessionStorage.getItem(KEY);
+    if (!source) return;
+    sessionStorage.setItem(KEY, source);
+    function forward() {
+      document.querySelectorAll('a[href]').forEach(link => {
+        try {
+          const url = new URL(link.href);
+          url.searchParams.set('source', source);
+          link.href = url.toString();
+        } catch (e) {
+          console.error('Bad link:', link.href, e);
+        }
+      });
+    }
+    forward();
+    document.addEventListener('DOMContentLoaded', forward);
+    setInterval(forward, 1000);
+  })();
+  </script>
 </body>
 </html>
